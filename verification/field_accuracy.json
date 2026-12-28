@@ -1,6 +1,6 @@
 {
   "repository": "enacted-state-va",
-  "check_timestamp": "2026-11-05T17:50:26.303957+00:00",
+  "check_timestamp": "2026-12-28T09:39:59.578982+00:00",
   "date_renderings_rules": [
     "YYYY-MM-DD",
     "MM/DD/YYYY",
@@ -246,83 +246,6 @@
       }
     },
     {
-      "record": "fairfax_county\\council_bills\\zo_112_1_2024_9.md",
-      "record_type": "legislative",
-      "jurisdiction": "va/fairfax_county",
-      "source_host": "www.fairfaxcounty.gov",
-      "sources_available": [
-        ".cache\\pdf_cache\\c8c406346e3ce328d0719a057479e88773d06af7a4cac05ba928106c345c2c25.bin"
-      ],
-      "source_metrics": [
-        {
-          "source_file": ".cache\\pdf_cache\\c8c406346e3ce328d0719a057479e88773d06af7a4cac05ba928106c345c2c25.bin",
-          "source_host": "www.fairfaxcounty.gov",
-          "page_count": 5,
-          "total_chars": 9913,
-          "chars_per_page": 1982.6,
-          "is_extractable": true
-        }
-      ],
-      "fields": {
-        "title": {
-          "result": "not found",
-          "recorded_value": "ZO-112.1-2024-9: Data Centers Zoning Ordinance Amendment",
-          "matched_string": null,
-          "source_file": ".cache\\pdf_cache\\c8c406346e3ce328d0719a057479e88773d06af7a4cac05ba928106c345c2c25.bin",
-          "source_host": "www.fairfaxcounty.gov",
-          "location": null
-        },
-        "action_status": {
-          "result": "not found",
-          "recorded_value": "Enacted",
-          "matched_string": null,
-          "source_file": ".cache\\pdf_cache\\c8c406346e3ce328d0719a057479e88773d06af7a4cac05ba928106c345c2c25.bin",
-          "source_host": "www.fairfaxcounty.gov",
-          "location": null
-        },
-        "introduced_date": {
-          "result": "found",
-          "recorded_value": "2024-07-16",
-          "matched_string": "July 16, 2024",
-          "source_file": ".cache\\pdf_cache\\c8c406346e3ce328d0719a057479e88773d06af7a4cac05ba928106c345c2c25.bin",
-          "source_host": "www.fairfaxcounty.gov",
-          "location": "page 5, line 14"
-        },
-        "enacted_date": {
-          "result": "found",
-          "recorded_value": "2024-09-10",
-          "matched_string": "September 10, 2024",
-          "source_file": ".cache\\pdf_cache\\c8c406346e3ce328d0719a057479e88773d06af7a4cac05ba928106c345c2c25.bin",
-          "source_host": "www.fairfaxcounty.gov",
-          "location": "page 1, line 9"
-        },
-        "effective_date": {
-          "result": "not found",
-          "recorded_value": "2024-09-11",
-          "matched_string": null,
-          "source_file": ".cache\\pdf_cache\\c8c406346e3ce328d0719a057479e88773d06af7a4cac05ba928106c345c2c25.bin",
-          "source_host": "www.fairfaxcounty.gov",
-          "location": null
-        },
-        "bill_number": {
-          "result": "found",
-          "recorded_value": "ZO-112.1-2024-9",
-          "matched_string": "1-2024",
-          "source_file": ".cache\\pdf_cache\\c8c406346e3ce328d0719a057479e88773d06af7a4cac05ba928106c345c2c25.bin",
-          "source_host": "www.fairfaxcounty.gov",
-          "location": "page 1, line 1"
-        },
-        "sponsor": {
-          "result": "not found",
-          "recorded_value": "Fairfax County Board of Supervisors",
-          "matched_string": null,
-          "source_file": ".cache\\pdf_cache\\c8c406346e3ce328d0719a057479e88773d06af7a4cac05ba928106c345c2c25.bin",
-          "source_host": "www.fairfaxcounty.gov",
-          "location": null
-        }
-      }
-    },
-    {
       "record": "water\\measurements\\arlington_des\\copper_tap_2024.md",
       "record_type": "measurement",
       "jurisdiction": "va/arlington",
@@ -476,11 +399,11 @@
     "min_chars_per_page": 50.0
   },
   "summary": {
-    "total_records": 6,
-    "total_fields": 39,
-    "found_exact": 27,
+    "total_records": 5,
+    "total_fields": 32,
+    "found_exact": 24,
     "found_derived": 0,
-    "not_found": 12,
+    "not_found": 8,
     "source_text_not_extractable": 0,
     "source_not_available": 0
   },
@@ -507,14 +430,6 @@
       "page_count": 72,
       "total_chars": 150248,
       "chars_per_page": 2086.777777777778,
-      "is_extractable": true
-    },
-    {
-      "source_file": ".cache\\pdf_cache\\c8c406346e3ce328d0719a057479e88773d06af7a4cac05ba928106c345c2c25.bin",
-      "source_host": "www.fairfaxcounty.gov",
-      "page_count": 5,
-      "total_chars": 9913,
-      "chars_per_page": 1982.6,
       "is_extractable": true
     },
     {

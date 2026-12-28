@@ -68,7 +68,7 @@ Arlington County Department of Environmental Services' published lead and copper
 
 ### Zoning and land use
 
-3 of the 9 Northern Virginia jurisdictions tracked here have records. Independent cities are jurisdictions in their own right.
+2 of the 9 Northern Virginia jurisdictions tracked here have records. Independent cities are jurisdictions in their own right.
 
 <details>
 <summary>All 9 jurisdictions</summary>
@@ -77,7 +77,7 @@ Arlington County Department of Environmental Services' published lead and copper
 | :-- | :-- | :-- |
 | City of Alexandria | [`alexandria/`](alexandria/) | Records |
 | Arlington County | [`arlington/`](arlington/) | Records |
-| Fairfax County | [`fairfax_county/`](fairfax_county/) | Records |
+| Fairfax County | [`fairfax_county/`](fairfax_county/) | No zoning records at the moment |
 | City of Fairfax | [`fairfax_city/`](fairfax_city/) | Not covered yet: code published only on Municode ([details](fairfax_city/SOURCING_BLOCKED.md)) |
 | City of Falls Church | [`falls_church/`](falls_church/) | Not covered yet: code published only on Municode ([details](falls_church/SOURCING_BLOCKED.md)) |
 | Loudoun County | [`loudoun/`](loudoun/) | Not covered yet: adopted amendments published on enCodePlus, code on Municode ([details](loudoun/SOURCING_BLOCKED.md)) |

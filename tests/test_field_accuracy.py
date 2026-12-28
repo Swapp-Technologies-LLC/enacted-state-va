@@ -117,7 +117,7 @@ class TestFieldAccuracy(unittest.TestCase):
 
         self.assertIn("repository", data)
         self.assertIn("records", data)
-        self.assertEqual(len(data["records"]), 6)
+        self.assertEqual(len(data["records"]), 5)
 
 
     # Blank PDF without text layer yields 'source text not extractable'
